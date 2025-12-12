@@ -1,0 +1,10 @@
+clc,clear,close all;
+
+n = 10; %počet bodov
+a = 15; %dlžka hrany
+
+x = (a*rand(n,1))-a/2
+y = (a*rand(n,1))-a/2
+
+idx = x>0 & y>0
+sx = [a/2 a/2]

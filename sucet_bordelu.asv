@@ -1,0 +1,13 @@
+clc,clear,close all;
+
+bordel = '1 2_3-5, 5 und 7';
+novybordel = [];
+odstranene_znaky = 0;
+
+for i = 1:length(bordel)
+if bordel(i) >= 48 && bordel(i) <=57
+    novybordel(end+1)=bordel(i);
+else
+    odstranene_znaky = odstranene_znaky+1;
+
+end

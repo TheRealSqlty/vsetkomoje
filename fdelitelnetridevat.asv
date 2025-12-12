@@ -1,0 +1,16 @@
+function fdelitelnetridevat(cislo)
+
+text = num2str(cislo)
+cifry = text - '0'
+sucet = sum(cifry)
+
+
+delitelne3 = (s)
+
+if cislo/3
+    disp('true')
+elseif cislo/9
+    disp('true')
+else
+    disp('false' + 'false')
+end
